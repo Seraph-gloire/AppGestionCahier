@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|c:\\users\\dell\\desktop\\l3iage\\appgestioncahiertexte\\appgestioncahiertexte\\views\\parametre\\frmclasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:appgestioncahiertexte\\views\\parametre\\frmclasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Views\\Parametre\\frmClasse.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\appgestioncahiertexte\\views\\parametre\\frmclasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:appgestioncahiertexte\\views\\parametre\\frmclasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Shared\\FillListOption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Shared\\FillListOption.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\CahierTexte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\CahierTexte.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Classe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\Classe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\BdCahierTexteContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\BdCahierTexteContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Matiere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\Matiere.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\AnneeAcademique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\AnneeAcademique.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\Utilisateur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\ListItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\ListItem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\ResponsableClasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\ResponsableClasse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Professeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\Professeur.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\appgestioncahiertexte\\frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:appgestioncahiertexte\\frmmdi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\frmMDI.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Syllabus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Models\\Syllabus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Migrations\\Configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Migrations\\Configuration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\frmMDI.resx||{81828910-B8B3-4D2B-99A3-067027C180C1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\frmMDI.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F96D9A62-7462-4817-A71C-F7C5678AA3CA}|AppGestionCahierTexte\\AppGestionCahierTexte.csproj|solutionrelative:AppGestionCahierTexte\\Form1.Designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmClasse.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.Designer.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Views\\Parametre\\frmClasse.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.Designer.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Views\\Parametre\\frmClasse.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:57:47.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmClasse.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs [Design]",
+              "RelativeToolTip": "AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-03T19:10:08.236Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FillListOption.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Shared\\FillListOption.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Shared\\FillListOption.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Shared\\FillListOption.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Shared\\FillListOption.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T02:09:11.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CahierTexte.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\CahierTexte.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\CahierTexte.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\CahierTexte.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\CahierTexte.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAYwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T21:56:55.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmClasse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Views\\Parametre\\frmClasse.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAUwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T09:41:27.544Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Classe.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Classe.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\Classe.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Classe.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\Classe.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:55:34.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BdCahierTexteContext.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\BdCahierTexteContext.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\BdCahierTexteContext.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\BdCahierTexteContext.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\BdCahierTexteContext.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAkwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T23:54:23.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Matiere.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Matiere.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\Matiere.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Matiere.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\Matiere.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:27:49.693Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AnneeAcademique.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\AnneeAcademique.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\AnneeAcademique.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\AnneeAcademique.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\AnneeAcademique.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-31T11:55:01.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Utilisateur.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Utilisateur.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\Utilisateur.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Utilisateur.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\Utilisateur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T11:01:25.754Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ListItem.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\ListItem.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\ListItem.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\ListItem.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\ListItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-04T01:54:05.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ResponsableClasse.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\ResponsableClasse.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\ResponsableClasse.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\ResponsableClasse.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\ResponsableClasse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T21:52:56.933Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Professeur.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Professeur.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\Professeur.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Professeur.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\Professeur.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T21:44:18.625Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "frmMDI.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\frmMDI.cs",
+              "ToolTip": "C:\\Users\\HP\\Documents\\LICENCE 3 PRO\\C#\\TP\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\HP\\Documents\\LICENCE 3 PRO\\C#\\TP\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T17:00:54.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "frmMDI.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\frmMDI.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\frmMDI.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAUwCYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T17:19:18.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Syllabus.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Syllabus.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Models\\Syllabus.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Models\\Syllabus.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Models\\Syllabus.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBkAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-01T22:07:19.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Configuration.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Migrations\\Configuration.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Migrations\\Configuration.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Migrations\\Configuration.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Migrations\\Configuration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-30T15:47:49.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "frmMDI.resx",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.resx",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\frmMDI.resx",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.resx",
+              "RelativeToolTip": "AppGestionCahierTexte\\frmMDI.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-12-10T19:56:01.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "frmMDI.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.Designer.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\frmMDI.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\frmMDI.Designer.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\frmMDI.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T19:55:54.669Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Form1.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Form1.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Form1.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:26:03.038Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "AppGestionCahierTexte\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\l3iage\\AppGestionCahierTexte\\AppGestionCahierTexte\\Form1.Designer.cs",
+              "RelativeToolTip": "AppGestionCahierTexte\\Form1.Designer.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-10T18:25:41.417Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
